@@ -1,0 +1,17 @@
+{
+  "dev": "oneplus_turbo_6x_b",
+  "zipdev": "6x",
+  "boot_size": 67108864,
+  "kernel_size": 17275545,
+  "ramdisk_size": 0,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "14.0.0",
+  "avb0": 17281024,
+  "has_avbf": true,
+  "kernel": "6.1.157-android14-11-o-g9f3e0d04f8d6",
+  "init_size": 8388608,
+  "init_osv": "14.0.0",
+  "init_rs": 3270976,
+  "kmi": "android14-6.1"
+}

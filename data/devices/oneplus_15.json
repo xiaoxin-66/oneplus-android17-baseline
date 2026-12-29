@@ -1,0 +1,17 @@
+{
+  "dev": "oneplus_15",
+  "zipdev": "15",
+  "boot_size": 100663296,
+  "kernel_size": 42101248,
+  "ramdisk_size": 0,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "",
+  "avb0": 42106880,
+  "has_avbf": true,
+  "kernel": "6.12.69-android16-6-g5fd39602326e-ab16372235-4k",
+  "init_size": 8388608,
+  "init_osv": "17.0.0",
+  "init_rs": 2872746,
+  "kmi": "android16-6.12"
+}

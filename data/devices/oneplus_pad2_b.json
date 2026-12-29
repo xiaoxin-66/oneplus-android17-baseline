@@ -1,0 +1,17 @@
+{
+  "dev": "oneplus_pad2_b",
+  "zipdev": "pad2",
+  "boot_size": 67108864,
+  "kernel_size": 17371174,
+  "ramdisk_size": 0,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "",
+  "avb0": 17379328,
+  "has_avbf": true,
+  "kernel": "6.6.118-android15-8-gb1422e39c313-abogki552867473-4k",
+  "init_size": 8388608,
+  "init_osv": "15.0.0",
+  "init_rs": 3073883,
+  "kmi": "android15-6.6"
+}

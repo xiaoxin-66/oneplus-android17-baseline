@@ -1,0 +1,17 @@
+{
+  "dev": "oneplus_ace5_pro_b",
+  "zipdev": "ace5pro",
+  "boot_size": 100663296,
+  "kernel_size": 37001728,
+  "ramdisk_size": 0,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "",
+  "avb0": 37007360,
+  "has_avbf": true,
+  "kernel": "6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k",
+  "init_size": 8388608,
+  "init_osv": "17.0.0",
+  "init_rs": 2870309,
+  "kmi": "android15-6.6"
+}

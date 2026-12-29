@@ -1,0 +1,34 @@
+dev	soc	android	source	branch	kmi	kernel	boot_size	kernel_size	ramdisk_size	header_version	boot_osv	init_osv	config	exports	boot_tmpl
+oneplus_ace_v	mt6895	17	dynamic	oneplus/mt6895	android12-5.10	5.10.236-android12-9-o-g72f67a3adb5a	67108864	20510484	1650963	4	12.0.0			yes	yes
+oneplus_ace_race_v	mt6895	17	dynamic	oneplus/mt6895	android12-5.10	5.10.226-android12-9-o-g18972ebc96a3	67108864	20486055	1650965	4	12.0.0			yes	yes
+oneplus_10_pro_b	sm8450	17	oneplusoss	oneplus/sm8450	android12-5.10	5.10.236-android12-9-o-g3317261f9fa1	201326592	48114492	1698751	4	12.0.0		yes	yes	yes
+oneplus_ace2_b	sm8475	17	oneplusoss	oneplus/sm8475	android12-5.10	5.10.246-android12-9-o-g374dd24caf16	201326592	48121660	1698751	4	12.0.0		yes	yes	yes
+oneplus_pad_mt6983_b	mt6983	17	dynamic	oneplus/mt6983	android14-6.1	6.1.172-android14-11-o-gf87ad508a2ff	67108864	17311992	0	4	14.0.0	14.0.0	yes	yes	yes
+oneplus_ace_2v_b	mt6983	17	dynamic	oneplus/mt6983	android12-5.10	5.10.246-android12-9-o-g288c2c3287ed	67108864	20563705	1650963	4	12.0.0			yes	yes
+oneplus_ace_pro_v	sm8475	17	oneplusoss	oneplus/sm8475	android12-5.10	5.10.236-android12-9-o-g273ff3162568	201326592	48113892	1698750	4	12.0.0		yes	yes	yes
+oneplus_11_b	sm8550	17	oneplusoss	oneplus/sm8550	android13-5.15	5.15.197-android13-8-o-01222-g5db9a745ae6b	201326592	54315520	0	4	13.0.0	17.0.0	yes	yes	yes
+oneplus_ace2_pro_b	sm8550	17	oneplusoss	oneplus/sm8550	android13-5.15	5.15.197-android13-8-o-01215-gebb3f44fc108	201326592	53189120	0	4	13.0.0	13.0.0	yes	yes	yes
+oneplus_ace3_b	sm8550	17	oneplusoss	oneplus/sm8550	android13-5.15	5.15.197-android13-8-o-01222-g5db9a745ae6b	201326592	54315520	0	4	13.0.0	17.0.0	yes	yes	yes
+oneplus_12_b	sm8650	17	oneplusoss	oneplus/sm8650	android14-6.1	6.1.157-android14-11-o-g9cea0a157758	201326592	35899904	0	4	14.0.0	17.0.0	yes	yes	yes
+oneplus_turbo_6x_b	mt6878	17	dynamic	oneplus/mt6878	android14-6.1	6.1.157-android14-11-o-g9f3e0d04f8d6	67108864	17275545	0	4	14.0.0	14.0.0	yes	yes	yes
+oneplus_turbo_6v	sm7635	17	oneplusoss	oneplus/sm7635	android14-6.1	6.1.157-android14-11-o-g5f64f501685f	100663296	35899904	0	4	14.0.0	17.0.0	yes	yes	yes
+oneplus_ace_3v_b	sm7675	17	oneplusoss	oneplus/sm7675	android14-6.1	6.1.157-android14-11-o-gfa18a61ca1b1	201326592	35899904	0	4	14.0.0	17.0.0	yes	yes	yes
+oneplus_ace3_pro_b	sm8650	17	oneplusoss	oneplus/sm8650	android14-6.1	6.1.157-android14-11-o-gfa18a61ca1b1	201326592	35899904	0	4	14.0.0	17.0.0	yes	yes	yes
+oneplus_ace5_b	sm8650	17	oneplusoss	oneplus/sm8650	android14-6.1	6.1.157-android14-11-o-gdc612721d560	201326592	35899904	0	4	14.0.0	17.0.0	yes	yes	yes
+oneplus_pad_pro_b	sm8650	17	oneplusoss	oneplus/sm8650	android14-6.1	6.1.157-android14-11-o-g0b12acfd4d40	201326592	35899904	0	4	14.0.0	17.0.0	yes	yes	yes
+oneplus_pad2_b	sm8650	17	oneplusoss	oneplus/sm8650	android15-6.6	6.6.118-android15-8-gb1422e39c313-abogki552867473-4k	67108864	17371174	0	4		15.0.0	yes	yes	yes
+oneplus_ace5_pro_b	sm8750	17	oneplusoss	oneplus/sm8750	android15-6.6	6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k	100663296	37001728	0	4		17.0.0	yes	yes	yes
+oneplus_13_b	sm8750	17	oneplusoss	oneplus/sm8750	android15-6.6	6.6.118-android15-8-ge10635625ae9-abogki577807702-4k	100663296	37001728	0	4		17.0.0	yes	yes	yes
+oneplus_13t_b	sm8750	17	oneplusoss	oneplus/sm8750	android15-6.6	6.6.118-android15-8-ge10635625ae9-abogki577807702-4k	100663296	37001728	0	4		17.0.0	yes	yes	yes
+oneplus_pad_2_pro_b	sm8750	17	oneplusoss	oneplus/sm8750	android15-6.6	6.6.89-android15-8-g5a0ffb447c1d-ab13771415-4k	100663296	36461056	0	4		15.0.0	yes	yes	yes
+oneplus_ace5_race_b	mt6989	17	dynamic	oneplus/mt6989	android14-6.1	6.1.172-android14-11-o-gf87ad508a2ff	67108864	17312092	0	4	14.0.0	14.0.0	yes	yes	yes
+oneplus_ace5_ultra_b	mt6991	17	dynamic	oneplus/mt6991	android15-6.6	6.6.118-android15-8-gb1422e39c313-abogki552867473-4k	67108864	17371174	0	4		15.0.0	yes	yes	yes
+oneplus_ace_6	sm8750	17	oneplusoss	oneplus/sm8750	android15-6.6	6.6.118-android15-8-ge10635625ae9-abogki577807702-4k	100663296	37001728	0	4		17.0.0	yes	yes	yes
+oneplus_turbo_6	sm8735	17	oneplusoss	oneplus/sm8735	android15-6.6	6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k	100663296	37001728	0	4		17.0.0	yes	yes	yes
+oneplus_ace_6t	sm8845	17	oneplusoss	oneplus/sm8845	android16-6.12	6.12.69-android16-6-gb1d12d482d76-ab16966461-4k	100663296	42166784	0	4		17.0.0	yes	yes	yes
+oneplus_15	sm8850	17	oneplusoss	oneplus/sm8850	android16-6.12	6.12.69-android16-6-g5fd39602326e-ab16372235-4k	100663296	42101248	0	4		17.0.0	yes	yes	yes
+oneplus_15t	sm8850	17	oneplusoss	oneplus/sm8850	android16-6.12	6.12.69-android16-6-gb1d12d482d76-ab16966461-4k	100663296	42166784	0	4		17.0.0	yes	yes	yes
+oneplus_pad_3_pro	sm8850	17	oneplusoss	oneplus/sm8850	android16-6.12	6.12.69-android16-6-gb1d12d482d76-ab16966461-4k	100663296	42166784	0	4		17.0.0	yes	yes	yes
+oneplus_ace6_ultra	mt6993	17	dynamic	oneplus/mt6993	android16-6.12	6.12.69-android16-6-gb1d12d482d76-ab16966461-4k	67108864	20263027	0	4		16.0.0	yes	yes	yes
+oneplus_16	sm8975	17	oneplusoss	oneplus/sm8975	android17-6.18	6.18.21-android17-5-g5489049a8442-ab16881216-4k	100663296	43207168	0	4		17.0.0	yes	yes	yes
+oneplus_16_aosp	sm8975	17	dynamic	oneplus/sm8975	android17-6.18	6.18.21-android17-5-g5489049a8442-ab16881216-4k	100663296	43207168	0	4		17.0.0		yes	yes

@@ -1,0 +1,14 @@
+{
+  "dev": "oneplus_ace_v",
+  "zipdev": "ace",
+  "boot_size": 67108864,
+  "kernel_size": 20510484,
+  "ramdisk_size": 1650963,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "12.0.0",
+  "avb0": 22175744,
+  "has_avbf": true,
+  "kernel": "5.10.236-android12-9-o-g72f67a3adb5a",
+  "kmi": "android12-5.10"
+}

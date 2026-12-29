@@ -1,0 +1,17 @@
+{
+  "dev": "oneplus_16_aosp",
+  "zipdev": "16",
+  "boot_size": 100663296,
+  "kernel_size": 43207168,
+  "ramdisk_size": 0,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "",
+  "avb0": 43212800,
+  "has_avbf": true,
+  "kernel": "6.18.21-android17-5-g5489049a8442-ab16881216-4k",
+  "init_size": 8388608,
+  "init_osv": "17.0.0",
+  "init_rs": 2872745,
+  "kmi": "android17-6.18"
+}

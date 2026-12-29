@@ -1,0 +1,17 @@
+{
+  "dev": "oneplus_ace2_pro_b",
+  "zipdev": "ace2pro",
+  "boot_size": 201326592,
+  "kernel_size": 53189120,
+  "ramdisk_size": 0,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "13.0.0",
+  "avb0": 53194752,
+  "has_avbf": true,
+  "kernel": "5.15.197-android13-8-o-01215-gebb3f44fc108",
+  "init_size": 8388608,
+  "init_osv": "13.0.0",
+  "init_rs": 2331345,
+  "kmi": "android13-5.15"
+}

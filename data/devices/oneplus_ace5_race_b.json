@@ -1,0 +1,17 @@
+{
+  "dev": "oneplus_ace5_race_b",
+  "zipdev": "ace5竞速版",
+  "boot_size": 67108864,
+  "kernel_size": 17312092,
+  "ramdisk_size": 0,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "14.0.0",
+  "avb0": 17317888,
+  "has_avbf": true,
+  "kernel": "6.1.172-android14-11-o-gf87ad508a2ff",
+  "init_size": 8388608,
+  "init_osv": "14.0.0",
+  "init_rs": 3073863,
+  "kmi": "android14-6.1"
+}

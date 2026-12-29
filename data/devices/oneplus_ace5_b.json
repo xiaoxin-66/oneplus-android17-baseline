@@ -1,0 +1,17 @@
+{
+  "dev": "oneplus_ace5_b",
+  "zipdev": "ace5",
+  "boot_size": 201326592,
+  "kernel_size": 35899904,
+  "ramdisk_size": 0,
+  "header_size": 1584,
+  "header_version": 4,
+  "boot_osv": "14.0.0",
+  "avb0": 35905536,
+  "has_avbf": true,
+  "kernel": "6.1.157-android14-11-o-gdc612721d560",
+  "init_size": 8388608,
+  "init_osv": "17.0.0",
+  "init_rs": 2872000,
+  "kmi": "android14-6.1"
+}
